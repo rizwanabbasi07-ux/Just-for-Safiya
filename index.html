@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Well Soon Safu 🩵</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0f7ff, #f5faff, #d9efff);
+  color: #35536b;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.bubble {
+  position: fixed;
+  bottom: -60px;
+  width: 25px;
+  height: 25px;
+  background: #ffffff70;
+  border-radius: 50%;
+  animation: float 12s infinite linear;
+  pointer-events: none;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 25px 16px 45px;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: #ffffffa8;
+  border: 1px solid #ffffff;
+  border-radius: 30px;
+  box-shadow: 0 12px 35px #9ccce533;
+}
+
+.heart {
+  font-size: 55px;
+  animation: beat 1.3s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.15); }
+}
+
+h1 {
+  color: #4c91c8;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.subtitle {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.card {
+  background: #ffffffc9;
+  padding: 22px;
+  border-radius: 22px;
+  margin-top: 20px;
+  box-shadow: 0 6px 20px #9ccce522;
+}
+
+h2 {
+  color: #4c91c8;
+  margin-bottom: 14px;
+  font-size: 21px;
+}
+
+.food {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin: 9px 0;
+  background: #eef9ff;
+  border-radius: 14px;
+  font-size: 15px;
+}
+
+.food span {
+  font-size: 25px;
+}
+
+.note {
+  background: #e0f3ff;
+  padding: 15px;
+  border-radius: 15px;
+  line-height: 1.8;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+button {
+  background: #69b5e7;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #69b5e744;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+#surprise {
+  display: none;
+  margin-top: 20px;
+  background: #e9f7ff;
+  padding: 20px;
+  border-radius: 20px;
+  line-height: 1.9;
+  animation: appear .6s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.warning {
+  background: #fff2ee;
+  color: #8c5146;
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 27px; }
+  .hero { padding: 30px 15px; }
+  .card { padding: 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bubble" style="left:10%;animation-delay:0s"></div>
+<div class="bubble" style="left:30%;animation-delay:3s"></div>
+<div class="bubble" style="left:55%;animation-delay:6s"></div>
+<div class="bubble" style="left:80%;animation-delay:2s"></div>
+
+<div class="container">
+
+  <section class="hero">
+    <div class="heart">🩵</div>
+    <h1>Get Well Soon, Safu!</h1>
+    <p class="subtitle">
+      My little sunshine ☁️<br>
+      Please take good care of yourself.<br>
+      Your health comes first, always.
+    </p>
+
+    <button onclick="showSurprise()">
+      Open Your Little Surprise 💌
+    </button>
+
+    <div id="surprise">
+      <h2>For My Safu 🩵</h2>
+      I wish I could make your tummy feel
+      better and take all your discomfort away.
+
+      <br><br>
+
+      For now, please rest, drink your ORS
+      and eat something gentle when you feel
+      ready.
+
+      <br><br>
+
+      No need to be strong all the time.
+      Just take care of yourself.
+
+      <br><br>
+
+      Sending you lots of love,
+      comfort and healing wishes. 🌷
+
+      <br><br>
+
+      <b>Get well soon, Safiya.</b>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🍚 What You Can Eat</h2>
+
+    <div class="food">
+      <span>🍚</span>
+      <div>Plain rice or soft khichdi</div>
+    </div>
+
+    <div class="food">
+      <span>🍌</span>
+      <div>Banana</div>
+    </div>
+
+    <div class="food">
+      <span>🥣</span>
+      <div>Light dal, dalia or clear soup</div>
+    </div>
+
+    <div class="food">
+      <span>🥔</span>
+      <div>Boiled potato or plain toast</div>
+    </div>
+
+    <div class="food">
+      <span>🍎</span>
+      <div>Soft apple or applesauce</div>
+    </div>
+
+    <div class="note">
+      Eat small portions whenever you feel able.
+      Don't force food if you're feeling nauseous.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🚫 Foods to Avoid for Now</h2>
+
+    <div class="food">
+      <span>🍟</span>
+      <div>Fried and oily foods</div>
+    </div>
+
+    <div class="food">
+      <span>🌶️</span>
+      <div>Very spicy food</div>
+    </div>
+
+    <div class="food">
+      <span>🥤</span>
+      <div>Cola, fizzy drinks and sugary juice</div>
+    </div>
+
+    <div class="food">
+      <span>🍰</span>
+      <div>Very sugary desserts</div>
+    </div>
+
+    <div class="food">
+      <span>🥛</span>
+      <div>Milk or dairy if it worsens diarrhoea</div>
+    </div>
+
+    <div class="note">
+      Avoid outside food until she feels better.
+      Choose freshly cooked, clean food.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>💧 Hydration Is Important</h2>
+
+    <div class="food">
+      <span>🧃</span>
+      <div>Use ORS sachets as directed on the packet.</div>
+    </div>
+
+    <div class="food">
+      <span>💧</span>
+      <div>Take small, frequent sips of water and ORS.</div>
+    </div>
+
+    <div class="food">
+      <span>🛌</span>
+      <div>Rest and get enough sleep.</div>
+    </div>
+
+    <div class="note">
+      Mix the entire ORS sachet with exactly the
+      amount of clean water written on its packet.
+      Don't add extra sugar or salt.
+
+      Prepared ORS should be used within 24 hours.
+    </div>
+  </section>
+
+  <section class="card warning">
+    <h2>⚠️ When to Get Medical Help</h2>
+
+    Please tell an adult and contact a doctor
+    urgently if Safu has:
+
+    <div class="food">
+      • Blood in stool or severe stomach pain
+    </div>
+
+    <div class="food">
+      • High fever or repeated vomiting
+    </div>
+
+    <div class="food">
+      • Very little urine, dizziness or fainting
+    </div>
+
+    <div class="food">
+      • Unable to keep fluids down
+    </div>
+
+    <div class="note">
+      Food poisoning can sometimes become serious.
+      A doctor should assess concerning symptoms.
+      Don't take antibiotics or diarrhoea medicines
+      without medical advice.
+    </div>
+  </section>
+
+  <div class="footer">
+    Made with lots of love 🩵<br>
+    Just for Safu 🌷<br><br>
+    <b>Rest well. Heal soon. Smile again.</b>
+  </div>
+
+</div>
+
+<script>
+function showSurprise() {
+  const box = document.getElementById("surprise");
+
+  box.style.display = "block";
+
+  for (let i = 0; i < 12; i++) {
+    const heart = document.createElement("div");
+
+    heart.innerHTML = ["🩵", "🤍", "🌸", "✨"][
+      Math.floor(Math.random() * 4)
+    ];
+
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.top = "100vh";
+    heart.style.fontSize = "24px";
+    heart.style.pointerEvents = "none";
+    heart.style.transition = "transform 3s, opacity 3s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.style.transform =
+        "translateY(-100vh) rotate(360deg)";
+      heart.style.opacity = "0";
+    }, 100);
+
+    setTimeout(() => heart.remove(), 3200);
+  }
+}
+</script>
+
+</body>
+</html>
